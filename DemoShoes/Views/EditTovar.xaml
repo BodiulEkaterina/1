@@ -1,0 +1,80 @@
+﻿<Window x:Class="DemoShoes.Views.EditTovar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoShoes.Views"
+        mc:Ignorable="d"
+        Title="Работа с товаром" Height="600" Width="800"
+        Icon="/Resource/Icon.ico">
+    <Grid>
+        <!--Деление окна на три зоны-->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="60"/>
+        </Grid.RowDefinitions>
+
+        <!--Заголовок-->
+        <Grid Grid.Row="0" Background="#7FFF00" >
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Image Grid.Column="0" Width="80" HorizontalAlignment="Left" Source="/Resource/Icon.png"/>
+            <TextBlock Name="tb_Caption" Text="??????" Grid.Column="1" Style="{StaticResource ForCaption}"/>
+            <Button x:Name="btn_Back" Grid.Column="2" Content="Назад" Click="btn_Back_Click"/>
+        </Grid>
+
+        <!--Центральная часть-->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <!--Поля товара-->
+                <ColumnDefinition Width="*"/>
+                <!--Фото товара-->
+            </Grid.ColumnDefinitions>
+
+            <!--Поля товара-->
+            <UniformGrid Grid.Column="0" Columns="2">
+                <TextBlock x:Name="tb_ID_Text" Text="ID" Style="{StaticResource ForTitle}"/>
+                <TextBox x:Name="tb_ID" IsEnabled="False"/>
+                <TextBlock Text="Наименование" Style="{StaticResource ForTitle}"/>
+                <ComboBox Name="cb_TovarName" />
+                <TextBlock Text="Категории" Style="{StaticResource ForTitle}"/>
+                <ComboBox Name="cb_Category"/>
+                <TextBlock Text="Описание" Style="{StaticResource ForTitle}"/>
+                <TextBox x:Name="tb_Description" TextWrapping="Wrap" VerticalScrollBarVisibility="Visible" />
+                <TextBlock Text="Производитель" Style="{StaticResource ForTitle}"/>
+                <ComboBox Name="cb_Manufacture"/>
+                <TextBlock Text="Поставщик" Style="{StaticResource ForTitle}"/>
+                <ComboBox Name="cb_Supplier"/>
+                <TextBlock Text="Цена" Style="{StaticResource ForTitle}"/>
+                <TextBox x:Name="tb_Price" />
+                <TextBlock Text="Единицы измерения" Style="{StaticResource ForTitle}"/>
+                <ComboBox Name="cb_Unit"/>
+                <TextBlock Text="Количество" Style="{StaticResource ForTitle}"/>
+                <TextBox x:Name="tb_CountStock" />
+                <TextBlock Text="Скидка" Style="{StaticResource ForTitle}"/>
+                <TextBox x:Name="tb_Discount" />
+            </UniformGrid>
+
+            <!--Фото-->
+            <Grid Grid.Column="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="4*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Image x:Name="image_Photo" Grid.Row="0" Stretch="Uniform" />
+                <Button x:Name="btn_Photo" Grid.Row="1" Content="???" Click="btn_Photo_Click"/>
+            </Grid>
+        </Grid>
+
+        <!--Для кнопок-->
+        <UniformGrid Grid.Row="2" Columns="1" Background="#7FFF00" >
+            <Button x:Name="btn_Fixed" Content="Фиксировать изменения в БД" Margin="200 5" Click="btn_Fixed_Click"/>
+        </UniformGrid>
+
+    </Grid>
+</Window>

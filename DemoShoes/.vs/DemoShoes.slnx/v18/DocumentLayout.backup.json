@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\_\u044D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0431\u043E\u0434\u044E\u043B\\demoshoes\\views\\editorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|solutionrelative:views\\editorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\_\u044D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0431\u043E\u0434\u044E\u043B\\demoshoes\\views\\edittovar.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|solutionrelative:views\\edittovar.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\_\u044D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0431\u043E\u0434\u044E\u043B\\demoshoes\\model\\model.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|solutionrelative:model\\model.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\_\u044D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0431\u043E\u0434\u044E\u043B\\demoshoes\\views\\editorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|solutionrelative:views\\editorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\_\u044D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0431\u043E\u0434\u044E\u043B\\demoshoes\\views\\order.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|solutionrelative:views\\order.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\_\u044D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0431\u043E\u0434\u044E\u043B\\demoshoes\\views\\order.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B867638B-DB2A-4916-94E1-F975B71E97FF}|DemoShoes.csproj|solutionrelative:views\\order.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditTovar.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\EditTovar.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\EditTovar.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\EditTovar.xaml.cs",
+              "RelativeToolTip": "Views\\EditTovar.xaml.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:29:27.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditOrder.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\EditOrder.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\EditOrder.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\EditOrder.xaml.cs*",
+              "RelativeToolTip": "Views\\EditOrder.xaml.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:08:03.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditOrder.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\EditOrder.xaml",
+              "RelativeDocumentMoniker": "Views\\EditOrder.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\EditOrder.xaml",
+              "RelativeToolTip": "Views\\EditOrder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-08T21:07:40.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Views\\Order.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\Order.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Order.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\Order.xaml.cs",
+              "RelativeToolTip": "Views\\Order.xaml.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAASwHEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:04:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\Order.xaml",
+              "RelativeDocumentMoniker": "Views\\Order.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Views\\Order.xaml",
+              "RelativeToolTip": "Views\\Order.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-08T21:01:46.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Model\\Model.edmx",
+              "RelativeDocumentMoniker": "Model\\Model.edmx",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\_\u042D\u043A\u0437\u0430\u043C\u0435\u043D\u044B\\\u0411\u043E\u0434\u044E\u043B\\DemoShoes\\Model\\Model.edmx [Diagram1]",
+              "RelativeToolTip": "Model\\Model.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-08T16:56:40.557Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

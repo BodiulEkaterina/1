@@ -1,0 +1,330 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="DBBodiulShoesModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="T_AddressPoint">
+    <Key>
+      <PropertyRef Name="IDAddressPoint" />
+    </Key>
+    <Property Name="IDAddressPoint" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="AddressPoint" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Order" Relationship="Self.FK_T_Order_T_AddressPoint" FromRole="T_AddressPoint" ToRole="T_Order" />
+  </EntityType>
+  <EntityType Name="T_Category">
+    <Key>
+      <PropertyRef Name="IDCategory" />
+    </Key>
+    <Property Name="IDCategory" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Category" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Tovar" Relationship="Self.FK_T_Tovar_T_Category" FromRole="T_Category" ToRole="T_Tovar" />
+  </EntityType>
+  <EntityType Name="T_Manufacturer">
+    <Key>
+      <PropertyRef Name="IDManufacturer" />
+    </Key>
+    <Property Name="IDManufacturer" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Manufacturer" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Tovar" Relationship="Self.FK_T_Tovar_T_Manufacturer" FromRole="T_Manufacturer" ToRole="T_Tovar" />
+  </EntityType>
+  <EntityType Name="T_Order">
+    <Key>
+      <PropertyRef Name="IDOrder" />
+    </Key>
+    <Property Name="IDOrder" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="DeliveryDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="IDAddressPoint" Type="Int32" Nullable="false" />
+    <Property Name="IDUser" Type="Int32" Nullable="false" />
+    <Property Name="Code" Type="Int32" Nullable="false" />
+    <Property Name="IDStatus" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="T_AddressPoint" Relationship="Self.FK_T_Order_T_AddressPoint" FromRole="T_Order" ToRole="T_AddressPoint" />
+    <NavigationProperty Name="T_Status" Relationship="Self.FK_T_Order_T_Status" FromRole="T_Order" ToRole="T_Status" />
+    <NavigationProperty Name="T_User" Relationship="Self.FK_T_Order_T_User" FromRole="T_Order" ToRole="T_User" />
+    <NavigationProperty Name="T_OrderTovar" Relationship="Self.FK_T_OrderTovar_T_Order" FromRole="T_Order" ToRole="T_OrderTovar" />
+  </EntityType>
+  <EntityType Name="T_OrderTovar">
+    <Key>
+      <PropertyRef Name="IDOrderTovar" />
+    </Key>
+    <Property Name="IDOrderTovar" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="IDOrder" Type="Int32" Nullable="false" />
+    <Property Name="IDTovar" Type="Int32" Nullable="false" />
+    <Property Name="Count" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="T_Order" Relationship="Self.FK_T_OrderTovar_T_Order" FromRole="T_OrderTovar" ToRole="T_Order" />
+    <NavigationProperty Name="T_Tovar" Relationship="Self.FK_T_OrderTovar_T_Tovar" FromRole="T_OrderTovar" ToRole="T_Tovar" />
+  </EntityType>
+  <EntityType Name="T_Role">
+    <Key>
+      <PropertyRef Name="IDRole" />
+    </Key>
+    <Property Name="IDRole" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Role" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_User" Relationship="Self.FK_T_User_T_Role" FromRole="T_Role" ToRole="T_User" />
+  </EntityType>
+  <EntityType Name="T_Status">
+    <Key>
+      <PropertyRef Name="IDStatus" />
+    </Key>
+    <Property Name="IDStatus" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Status" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Order" Relationship="Self.FK_T_Order_T_Status" FromRole="T_Status" ToRole="T_Order" />
+  </EntityType>
+  <EntityType Name="T_Supplier">
+    <Key>
+      <PropertyRef Name="IDSupplier" />
+    </Key>
+    <Property Name="IDSupplier" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Supplier" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Tovar" Relationship="Self.FK_T_Tovar_T_Supplier" FromRole="T_Supplier" ToRole="T_Tovar" />
+  </EntityType>
+  <EntityType Name="T_Tovar">
+    <Key>
+      <PropertyRef Name="IDTovar" />
+    </Key>
+    <Property Name="IDTovar" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Article" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="IDTovarName" Type="Int32" Nullable="false" />
+    <Property Name="IDUnit" Type="Int32" Nullable="false" />
+    <Property Name="Price" Type="Decimal" Precision="18" Scale="0" Nullable="false" />
+    <Property Name="IDSupplier" Type="Int32" Nullable="false" />
+    <Property Name="IDManufacturer" Type="Int32" Nullable="false" />
+    <Property Name="IDCategory" Type="Int32" Nullable="false" />
+    <Property Name="Discount" Type="Int32" Nullable="false" />
+    <Property Name="CountStock" Type="Int32" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Photo" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="T_Category" Relationship="Self.FK_T_Tovar_T_Category" FromRole="T_Tovar" ToRole="T_Category" />
+    <NavigationProperty Name="T_Manufacturer" Relationship="Self.FK_T_Tovar_T_Manufacturer" FromRole="T_Tovar" ToRole="T_Manufacturer" />
+    <NavigationProperty Name="T_OrderTovar" Relationship="Self.FK_T_OrderTovar_T_Tovar" FromRole="T_Tovar" ToRole="T_OrderTovar" />
+    <NavigationProperty Name="T_Supplier" Relationship="Self.FK_T_Tovar_T_Supplier" FromRole="T_Tovar" ToRole="T_Supplier" />
+    <NavigationProperty Name="T_TovarName" Relationship="Self.FK_T_Tovar_T_TovarName" FromRole="T_Tovar" ToRole="T_TovarName" />
+    <NavigationProperty Name="T_Unit" Relationship="Self.FK_T_Tovar_T_Unit" FromRole="T_Tovar" ToRole="T_Unit" />
+  </EntityType>
+  <EntityType Name="T_TovarName">
+    <Key>
+      <PropertyRef Name="IDTovarName" />
+    </Key>
+    <Property Name="IDTovarName" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TovarName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Tovar" Relationship="Self.FK_T_Tovar_T_TovarName" FromRole="T_TovarName" ToRole="T_Tovar" />
+  </EntityType>
+  <EntityType Name="T_Unit">
+    <Key>
+      <PropertyRef Name="IDUnit" />
+    </Key>
+    <Property Name="IDUnit" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Unit" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Tovar" Relationship="Self.FK_T_Tovar_T_Unit" FromRole="T_Unit" ToRole="T_Tovar" />
+  </EntityType>
+  <EntityType Name="T_User">
+    <Key>
+      <PropertyRef Name="IDUser" />
+    </Key>
+    <Property Name="IDUser" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="IDRole" Type="Int32" Nullable="false" />
+    <Property Name="UserName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Login" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Password" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="T_Order" Relationship="Self.FK_T_Order_T_User" FromRole="T_User" ToRole="T_Order" />
+    <NavigationProperty Name="T_Role" Relationship="Self.FK_T_User_T_Role" FromRole="T_User" ToRole="T_Role" />
+  </EntityType>
+  <Association Name="FK_T_Order_T_AddressPoint">
+    <End Role="T_AddressPoint" Type="Self.T_AddressPoint" Multiplicity="1" />
+    <End Role="T_Order" Type="Self.T_Order" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_AddressPoint">
+        <PropertyRef Name="IDAddressPoint" />
+      </Principal>
+      <Dependent Role="T_Order">
+        <PropertyRef Name="IDAddressPoint" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Tovar_T_Category">
+    <End Role="T_Category" Type="Self.T_Category" Multiplicity="1" />
+    <End Role="T_Tovar" Type="Self.T_Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Category">
+        <PropertyRef Name="IDCategory" />
+      </Principal>
+      <Dependent Role="T_Tovar">
+        <PropertyRef Name="IDCategory" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Tovar_T_Manufacturer">
+    <End Role="T_Manufacturer" Type="Self.T_Manufacturer" Multiplicity="1" />
+    <End Role="T_Tovar" Type="Self.T_Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Manufacturer">
+        <PropertyRef Name="IDManufacturer" />
+      </Principal>
+      <Dependent Role="T_Tovar">
+        <PropertyRef Name="IDManufacturer" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Order_T_Status">
+    <End Role="T_Status" Type="Self.T_Status" Multiplicity="1" />
+    <End Role="T_Order" Type="Self.T_Order" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Status">
+        <PropertyRef Name="IDStatus" />
+      </Principal>
+      <Dependent Role="T_Order">
+        <PropertyRef Name="IDStatus" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Order_T_User">
+    <End Role="T_User" Type="Self.T_User" Multiplicity="1" />
+    <End Role="T_Order" Type="Self.T_Order" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_User">
+        <PropertyRef Name="IDUser" />
+      </Principal>
+      <Dependent Role="T_Order">
+        <PropertyRef Name="IDUser" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_OrderTovar_T_Order">
+    <End Role="T_Order" Type="Self.T_Order" Multiplicity="1" />
+    <End Role="T_OrderTovar" Type="Self.T_OrderTovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Order">
+        <PropertyRef Name="IDOrder" />
+      </Principal>
+      <Dependent Role="T_OrderTovar">
+        <PropertyRef Name="IDOrder" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_OrderTovar_T_Tovar">
+    <End Role="T_Tovar" Type="Self.T_Tovar" Multiplicity="1" />
+    <End Role="T_OrderTovar" Type="Self.T_OrderTovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Tovar">
+        <PropertyRef Name="IDTovar" />
+      </Principal>
+      <Dependent Role="T_OrderTovar">
+        <PropertyRef Name="IDTovar" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_User_T_Role">
+    <End Role="T_Role" Type="Self.T_Role" Multiplicity="1" />
+    <End Role="T_User" Type="Self.T_User" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Role">
+        <PropertyRef Name="IDRole" />
+      </Principal>
+      <Dependent Role="T_User">
+        <PropertyRef Name="IDRole" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Tovar_T_Supplier">
+    <End Role="T_Supplier" Type="Self.T_Supplier" Multiplicity="1" />
+    <End Role="T_Tovar" Type="Self.T_Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Supplier">
+        <PropertyRef Name="IDSupplier" />
+      </Principal>
+      <Dependent Role="T_Tovar">
+        <PropertyRef Name="IDSupplier" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Tovar_T_TovarName">
+    <End Role="T_TovarName" Type="Self.T_TovarName" Multiplicity="1" />
+    <End Role="T_Tovar" Type="Self.T_Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_TovarName">
+        <PropertyRef Name="IDTovarName" />
+      </Principal>
+      <Dependent Role="T_Tovar">
+        <PropertyRef Name="IDTovarName" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_T_Tovar_T_Unit">
+    <End Role="T_Unit" Type="Self.T_Unit" Multiplicity="1" />
+    <End Role="T_Tovar" Type="Self.T_Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="T_Unit">
+        <PropertyRef Name="IDUnit" />
+      </Principal>
+      <Dependent Role="T_Tovar">
+        <PropertyRef Name="IDUnit" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="DBBodiulShoes" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="T_AddressPoint" EntityType="Self.T_AddressPoint" />
+    <EntitySet Name="T_Category" EntityType="Self.T_Category" />
+    <EntitySet Name="T_Manufacturer" EntityType="Self.T_Manufacturer" />
+    <EntitySet Name="T_Order" EntityType="Self.T_Order" />
+    <EntitySet Name="T_OrderTovar" EntityType="Self.T_OrderTovar" />
+    <EntitySet Name="T_Role" EntityType="Self.T_Role" />
+    <EntitySet Name="T_Status" EntityType="Self.T_Status" />
+    <EntitySet Name="T_Supplier" EntityType="Self.T_Supplier" />
+    <EntitySet Name="T_Tovar" EntityType="Self.T_Tovar" />
+    <EntitySet Name="T_TovarName" EntityType="Self.T_TovarName" />
+    <EntitySet Name="T_Unit" EntityType="Self.T_Unit" />
+    <EntitySet Name="T_User" EntityType="Self.T_User" />
+    <AssociationSet Name="FK_T_Order_T_AddressPoint" Association="Self.FK_T_Order_T_AddressPoint">
+      <End Role="T_AddressPoint" EntitySet="T_AddressPoint" />
+      <End Role="T_Order" EntitySet="T_Order" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Tovar_T_Category" Association="Self.FK_T_Tovar_T_Category">
+      <End Role="T_Category" EntitySet="T_Category" />
+      <End Role="T_Tovar" EntitySet="T_Tovar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Tovar_T_Manufacturer" Association="Self.FK_T_Tovar_T_Manufacturer">
+      <End Role="T_Manufacturer" EntitySet="T_Manufacturer" />
+      <End Role="T_Tovar" EntitySet="T_Tovar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Order_T_Status" Association="Self.FK_T_Order_T_Status">
+      <End Role="T_Status" EntitySet="T_Status" />
+      <End Role="T_Order" EntitySet="T_Order" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Order_T_User" Association="Self.FK_T_Order_T_User">
+      <End Role="T_User" EntitySet="T_User" />
+      <End Role="T_Order" EntitySet="T_Order" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_OrderTovar_T_Order" Association="Self.FK_T_OrderTovar_T_Order">
+      <End Role="T_Order" EntitySet="T_Order" />
+      <End Role="T_OrderTovar" EntitySet="T_OrderTovar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_OrderTovar_T_Tovar" Association="Self.FK_T_OrderTovar_T_Tovar">
+      <End Role="T_Tovar" EntitySet="T_Tovar" />
+      <End Role="T_OrderTovar" EntitySet="T_OrderTovar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_User_T_Role" Association="Self.FK_T_User_T_Role">
+      <End Role="T_Role" EntitySet="T_Role" />
+      <End Role="T_User" EntitySet="T_User" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Tovar_T_Supplier" Association="Self.FK_T_Tovar_T_Supplier">
+      <End Role="T_Supplier" EntitySet="T_Supplier" />
+      <End Role="T_Tovar" EntitySet="T_Tovar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Tovar_T_TovarName" Association="Self.FK_T_Tovar_T_TovarName">
+      <End Role="T_TovarName" EntitySet="T_TovarName" />
+      <End Role="T_Tovar" EntitySet="T_Tovar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_T_Tovar_T_Unit" Association="Self.FK_T_Tovar_T_Unit">
+      <End Role="T_Unit" EntitySet="T_Unit" />
+      <End Role="T_Tovar" EntitySet="T_Tovar" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="3d42b8e8251a4ab283e8fd445485bae7" Name="Diagram1">
+        <EntityTypeShape EntityType="DBBodiulShoesModel.sysdiagrams" Width="1.5" PointX="14.875" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_AddressPoint" Width="1.5" PointX="9.625" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Category" Width="1.5" PointX="0.75" PointY="0.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Manufacturer" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Order" Width="1.5" PointX="7.75" PointY="1.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_OrderTovar" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Role" Width="1.5" PointX="7.5" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Status" Width="1.5" PointX="9.625" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Supplier" Width="1.5" PointX="0.75" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Tovar" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_TovarName" Width="1.5" PointX="0.75" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_Unit" Width="1.5" PointX="3" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBBodiulShoesModel.T_User" Width="1.5" PointX="5.75" PointY="5.125" IsExpanded="true" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Order_T_AddressPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Tovar_T_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Tovar_T_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Order_T_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Order_T_User" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_OrderTovar_T_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_OrderTovar_T_Tovar" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_User_T_Role" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Tovar_T_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Tovar_T_TovarName" ManuallyRouted="false" />
+        <AssociationConnector Association="DBBodiulShoesModel.FK_T_Tovar_T_Unit" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

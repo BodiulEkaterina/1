@@ -1,0 +1,62 @@
+﻿<Window x:Class="DemoShoes.Views.Order"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoShoes.Views"
+        mc:Ignorable="d"
+        Title="Список заказов" Height="450" Width="800" Icon="/Resource/Icon.ico">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="70"/>
+        </Grid.RowDefinitions>
+
+        <!--Заголовок-->
+        <Grid Grid.Row="0" Background="#7FFF00">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="4*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="1" Text="Список заказов" Style="{StaticResource ForCaption}"/>
+            <Button Name="btn_Exit" Grid.Column="0" Content="Назад" Click="btn_Exit_Click"/>
+        </Grid>
+
+        <!--Центр Список заказов-->
+        <ListBox x:Name="lb_Orders" Grid.Row="1" HorizontalAlignment="Stretch"
+                 HorizontalContentAlignment="Stretch" SelectionChanged="lb_Orders_SelectionChanged" >
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="Black" BorderThickness="2">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="4*"/>
+                                <!--Описание заказа-->
+                                <ColumnDefinition Width="*"/>
+                                <!--Дата доставки-->
+                            </Grid.ColumnDefinitions>
+
+                            <!-- Левая колонка-описание заказа-->
+                            <StackPanel Grid.Column="0" Orientation="Vertical">
+                                <TextBlock Text="{Binding Path=Code, StringFormat='Код заказа: {0}'}" Style="{StaticResource ListTextBlock}" FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Path=T_Status.Status, StringFormat='Статус заказа: {0}'}" Style="{StaticResource ListTextBlock}"/>
+                                <TextBlock Text="{Binding Path=T_AddressPoint.AddressPoint, StringFormat='Адрес пункта выдачи: {0}'}" Style="{StaticResource ListTextBlock}"/>
+                                <TextBlock Text="{Binding Path=OrderDate, StringFormat='Дата заказа: {0:yyyy:MM:dd}'}" Style="{StaticResource ListTextBlock}"/>
+                            </StackPanel>
+                            <!-- Правая колонка-дата доставки-->
+                            <TextBlock Grid.Column="1" Text="{Binding Path=DeliveryDate, StringFormat=Дата доставки: {0:yyyy:MM:dd}}" 
+                                   Style="{StaticResource ListTextBlock}" FontWeight="Bold"/>
+                        </Grid>
+                    </Border >
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <!--Подвал-->
+        <UniformGrid x:Name="u_Grid" Grid.Row="2" Background="#7FFF00" Columns="2">
+            <Button x:Name="btn_Add_Order" Content="Добавить заказ" Click="btn_Add_Order_Click"/>
+            <Button x:Name="btn_Delete_Order" Content="Удаление заказа" Click="btn_Delete_Order_Click"/>
+        </UniformGrid>
+    </Grid>
+</Window>
